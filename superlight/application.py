@@ -16,7 +16,7 @@ from superlight.page_processes import ProcessesPage
 from superlight.page_storage import StoragePage
 
 PAGES = ("resources", "apps", "processes", "battery", "storage")
-AUTO_COLLAPSE_WIDTH = 700
+AUTO_COLLAPSE_WIDTH = 1000
 
 class SuperlightWindow(Gtk.ApplicationWindow):
     def __init__(self, app):
